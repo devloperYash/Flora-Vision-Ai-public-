@@ -1,0 +1,215 @@
+/* General Styles from app.py */
+.floravision-title {
+    font-size: 3rem;
+    color: #28a745;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.insight-box {
+    background-color: #f0f8f0;
+    border-left: 5px solid #28a745;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.header-home {
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Logo Animation Styles from main.py */
+@keyframes slideIn {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes swayLeaf1 {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(10deg);
+    }
+}
+
+@keyframes swayLeaf2 {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(-12deg);
+    }
+}
+
+/* Footer Styles from main.py */
+.footer {
+    background: linear-gradient(135deg, #00b894, #1abc9c);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0px -4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 10px 10px 0 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer a:hover {
+    color: #f39c12;
+}
+
+.footer p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.footer .social-icons {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.footer .social-icons li {
+    margin: 0 25px;
+    transition: transform 0.3s;
+}
+
+.footer .social-icons li a {
+    font-size: 28px;
+    color: #fff;
+}
+
+.footer .social-icons li:hover {
+    transform: scale(1.2);
+}
+
+.footer .social-icons li a:hover {
+    color: #f39c12;
+}
+
+.footer .scroll-top {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.footer .scroll-top:hover {
+    color: #f39c12;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .flora-vision,
+    .ai {
+        font-size: 1.5rem;
+        padding: 8px 12px;
+        letter-spacing: 1.5px;
+    }
+    .footer {
+        padding: 30px 20px;
+        font-size: 16px;
+    }
+    .footer .social-icons {
+        flex-direction: column;
+    }
+    .footer .social-icons li {
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .flora-vision,
+    .ai {
+        font-size: 1.2rem;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+    }
+    .flora-vision div,
+    .ai div {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Tutorial Video Page Styles */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #4CAF50, #ffffff);
+    margin: 20px 0;
+    animation: slideIn 2s ease-in-out;
+}
+
+.button {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 16px;
+    margin: 5px 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color:rgb(127, 161, 129);
+}
+
+.image-container img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.image-container img:hover {
+    transform: scale(1.05);
+}

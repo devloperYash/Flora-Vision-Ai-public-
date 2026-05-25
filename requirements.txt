@@ -1,0 +1,17 @@
+streamlit
+tensorflow
+numpy
+Pillow
+pyautogui
+pandas
+requests
+plotly
+pytz
+timezonefinder
+folium
+opencv-python-headless
+streamlit-folium
+geocoder
+pyttsx3
+google-generativeai
+
